@@ -1,0 +1,3 @@
+127.0.0.1 - - [25/Oct/2025:22:01:22] "GET /api/data HTTP/1.1" 200
+127.0.0.1 - - [25/Oct/2025:22:02:15] "POST /api/upload HTTP/1.1" 500 ERROR upload failed
+192.168.1.10 - - [25/Oct/2025:22:03:00] "GET /api/data HTTP/1.1" 404 WARN not found
